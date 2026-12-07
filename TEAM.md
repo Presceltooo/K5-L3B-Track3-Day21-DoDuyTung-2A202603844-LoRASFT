@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân (Đỗ Duy Tùng) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-DoDuyTung-2A202603844-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Đỗ Duy Tùng (trưởng nhóm) | 2A202603844 | Thực hiện toàn bộ bài lab (CP1–CP4 & Bonus) | chưa |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## DoDuyTung-2A202603844
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4 / Bonus (`--no-template-kwargs`, `--target q_proj,v_proj`)
+- Đã làm gì: Thực hiện toàn bộ quy trình LoRA SFT trên `Qwen/Qwen3-0.6B` (đường LogiX) gồm mask audit, huấn luyện LoRA trên Colab T4, so sánh công bằng với base và regression check trên SQL, export GGUF round-trip, cùng 2 thí nghiệm bonus và viết báo cáo tổng kết.
+- Đóng góp: 100%
